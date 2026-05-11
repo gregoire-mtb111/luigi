@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs de base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Thème cinéma moderne - Palette rouge/or -->
+    <color name="md_theme_light_primary">#C41E3A</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFDAD6</color>
+    <color name="md_theme_light_onPrimaryContainer">#410002</color>
+
+    <color name="md_theme_light_secondary">#FFB300</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#FFECB3</color>
+    <color name="md_theme_light_onSecondaryContainer">#3E2723</color>
+
+    <color name="md_theme_light_tertiary">#5D4037</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#D7CCC8</color>
+    <color name="md_theme_light_onTertiaryContainer">#1B0000</color>
+
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#201A19</color>
+    <color name="md_theme_light_surface">#FFFBFE</color>
+    <color name="md_theme_light_onSurface">#201A19</color>
+    <color name="md_theme_light_surfaceVariant">#F5DDDB</color>
+    <color name="md_theme_light_onSurfaceVariant">#534341</color>
+    <color name="md_theme_light_outline">#857371</color>
+
+    <!-- Thème sombre - Cinéma immersif -->
+    <color name="md_theme_dark_primary">#FFB4AB</color>
+    <color name="md_theme_dark_onPrimary">#690005</color>
+    <color name="md_theme_dark_primaryContainer">#93000A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFDAD6</color>
+
+    <color name="md_theme_dark_secondary">#FFD54F</color>
+    <color name="md_theme_dark_onSecondary">#3E2723</color>
+    <color name="md_theme_dark_secondaryContainer">#8D6E63</color>
+    <color name="md_theme_dark_onSecondaryContainer">#FFECB3</color>
+
+    <color name="md_theme_dark_tertiary">#EFEBE9</color>
+    <color name="md_theme_dark_onTertiary">#362F2E</color>
+    <color name="md_theme_dark_tertiaryContainer">#4D4544</color>
+    <color name="md_theme_dark_onTertiaryContainer">#D7CCC8</color>
+
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+
+    <color name="md_theme_dark_background">#201A19</color>
+    <color name="md_theme_dark_onBackground">#EDE0DE</color>
+    <color name="md_theme_dark_surface">#181212</color>
+    <color name="md_theme_dark_onSurface">#EDE0DE</color>
+    <color name="md_theme_dark_surfaceVariant">#534341</color>
+    <color name="md_theme_dark_onSurfaceVariant">#D8C2BF</color>
+    <color name="md_theme_dark_outline">#A08C8A</color>
+
+    <!-- Couleurs fonctionnelles -->
+    <color name="cinema_red">#C41E3A</color>
+    <color name="cinema_gold">#FFB300</color>
+    <color name="cinema_dark">#1A1A1A</color>
+    <color name="cinema_dark_light">#2C2C2C</color>
+
+    <!-- Transparences -->
+    <color name="overlay_dark">#AA000000</color>
+    <color name="overlay_light">#22FFFFFF</color>
+</resources>

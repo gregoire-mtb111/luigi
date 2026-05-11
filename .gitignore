@@ -1,0 +1,30 @@
+# Temporaires Claude
+tmpclaude-*
+nul
+
+# Backend et BDD
+peach-database/
+toad-backend/
+
+# Fichiers sensibles
+local.properties
+user.txt
+IDENTIFIANTS_LOGIN.txt
+
+# Markdown et scripts
+*.md
+*.txt
+*.bat
+
+# Android build
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.DS_Store

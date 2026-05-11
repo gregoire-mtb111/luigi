@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#7C4DFF"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="40dp">
+
+        <TextView
+            android:id="@+id/txtTitreMenu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="RFTG Movies"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnDeconnexion"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Quitter"
+            android:textSize="12sp"
+            android:textColor="#7C4DFF"
+            android:backgroundTint="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Bouton Films -->
+    <Button
+        android:id="@+id/btnVoirFilms"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Voir les films"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#7C4DFF"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Bouton Panier -->
+    <Button
+        android:id="@+id/btnVoirPanier"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Mon panier"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#5E35B1"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Bouton Locations -->
+    <Button
+        android:id="@+id/btnVoirLocations"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Locations clients"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3949AB" />
+
+</LinearLayout>

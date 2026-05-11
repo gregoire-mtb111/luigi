@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions réseau nécessaires pour appeler l'API REST -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Autoriser le trafic HTTP en clair (nécessaire pour le développement local) -->
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="gth_rftg"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.applicationrftggth"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        tools:targetApi="31">
+
+        <!-- Activity principale : écran de connexion -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity Menu -->
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Activity Liste des films -->
+        <activity
+            android:name=".ListefilmsActivity"
+            android:exported="false"
+            android:parentActivityName=".MenuActivity" />
+
+        <!-- Activity Détail d'un film -->
+        <activity
+            android:name=".Detailfilms"
+            android:exported="false"
+            android:parentActivityName=".ListefilmsActivity" />
+
+        <!-- Activity Panier -->
+        <activity
+            android:name=".PanierActivity"
+            android:exported="false"
+            android:parentActivityName=".MenuActivity" />
+
+        <!-- Activity Locations -->
+        <activity
+            android:name=".LocationsActivity"
+            android:exported="false"
+            android:parentActivityName=".MenuActivity" />
+
+    </application>
+
+</manifest>
